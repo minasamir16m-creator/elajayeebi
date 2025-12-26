@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="موقع العجايبي الرسمي. خدمات برمجية متدرجة القوة بقيادة المبرمج مينا سمير فهمي. أسعار تبدأ من 20 جنيه. الموقع الوحيد والرسمي.">
+    <meta name="keywords" content="العجايبي, مينا سمير فهمي, برمجة, تطوير مواقع, اسعار البرمجة, تصميم مواقع, تطبيقات, حماية">
+    <meta name="author" content="مينا سمير فهمي">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="العجايبي | خدمات برمجية قوية">
+    <meta property="og:description" content="الحلول البرمجية الأقوى في مصر مع المبرمج مينا سمير فهمي.">
+    
+    <title>العجايبي | المبرمج مينا سمير فهمي</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@300;500;700;800&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- التصميم الأساسي: ألوان الهيبة والقوة --- */
+        :root {
+            --main-bg: #050505;       /* أسود حالك */
+            --card-bg: #111111;       /* رمادي فحمي */
+            --gold: #FFD700;          /* ذهبي ساطع */
+            --neon-blue: #00f2ff;     /* أزرق سيبراني */
+            --danger: #ff3b3b;        /* أحمر للتحذير */
+            --text-main: #ffffff;
+            --text-sec: #bbbbbb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Changa', sans-serif; /* خط تكنولوجي قوي */
+            background-color: var(--main-bg);
+            color: var(--text-main);
+            overflow-x: hidden;
+            border-top: 5px solid var(--gold);
+        }
+
+        /* --- شريط التحذير الأمني (هام جداً) --- */
+        .security-alert {
+            background-color: #2a0a0a;
+            border-bottom: 2px solid var(--danger);
+            color: var(--text-main);
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .security-alert i { color: var(--danger); margin-left: 10px; animation: blink 1.5s infinite; }
+        
+        @keyframes blink { 50% { opacity: 0.5; } }
+
+        /* --- الهيدر (العنوان) --- */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 900;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            color: var(--neon-blue);
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* --- الحاويات --- */
+        .container {
+            max-width: 1300px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* --- العناوين --- */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin: 50px 0 30px;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--text-main);
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60%;
+            height: 4px;
+            background: var(--gold);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        /* --- شبكة المحركات (الأسعار) --- */
+        .engines-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        /* تصميم الكارت العام */
+        .engine-card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .engine-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);
+        }
+
+        .engine-num {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #222;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #555;
+            font-size: 1.2rem;
+            border: 2px solid #333;
+        }
+
+        .engine-price {
+            font-size: 2.2rem;
+            color: var(--text-main);
+            font-weight: 900;
+            margin: 15px 0;
+        }
+        
+        .engine-price small { font-size: 1rem; color: var(--text-sec); }
+
+        .engine-specs {
+            list-style: none;
+            padding: 0;
+            text-align: right;
+            margin: 20px 0;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        .engine-specs li {
+            margin-bottom: 8px;
+            border-bottom: 1px solid #222;
+            padding-bottom: 5px;
+        }
+        
+        .engine-specs li i { color: var(--neon-blue); margin-left: 8px; }
+
+        /* --- تصميم الفئة الكبرى (الخاصة) --- */
+        .grand-category {
+            grid-column: 1 / -1; /* تأخذ العرض كامل */
+            margin-top: 50px;
+            border-top: 2px dashed var(--gold);
+            padding-top: 30px;
+            text-align: center;
+        }
+        
+        .grand-title {
+            color: var(--gold);
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .grand-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        /* كروت الفئة الكبرى */
+        .grand-card {
+            background: linear-gradient(145deg, #1a1a1a, #000);
+            border: 2px solid var(--gold);
+            padding: 40px;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .grand-card::before {
+            content: 'PREMIUM';
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold);
+            color: #000;
+            padding: 2px 15px;
+            font-size: 0.8rem;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .grand-card .engine-price { color: var(--gold); font-size: 3rem; }
+        .grand-card .engine-specs li i { color: var(--gold); }
+
+        /* زر الطلب */
+        .btn-order {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: transparent;
+            border: 2px solid var(--neon-blue);
+            color: var(--neon-blue);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .grand-card .btn-order {
+            background: var(--gold);
+            color: #000;
+            border-color: var(--gold);
+        }
+
+        .btn-order:hover {
+            background: var(--neon-blue);
+            color: #000;
+        }
+
+        .grand-card .btn-order:hover {
+            background: #fff;
+            border-color: #fff;
+        }
+
+        /* --- الفوتر والحقوق --- */
+        footer {
+            background: #000;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #222;
+            color: #666;
+            margin-top: 80px;
+        }
+
+        footer strong { color: var(--text-main); }
+
+        /* --- زر الواتس العائم --- */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.6);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+            border: 2px solid white;
+        }
+        
+        .whatsapp-btn:hover { transform: scale(1.05); }
+
+        /* للموبايل */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .grand-grid { grid-template-columns: 1fr; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="security-alert">
+        <i class="fas fa-exclamation-triangle"></i>
+        <strong>تنبيه هام جداً:</strong> أنا <strong>مينا سمير فهمي</strong> غير مسؤول عن أي عملية احتيال تتم خارج هذا الموقع أو عبر أرقام أخرى. رقمي الوحيد هو <strong>01062796745</strong>.
+    </div>
+
+    <header>
+        <h1>العجايبي</h1>
+        <p>بقيادة المبرمج / مينا سمير فهمي</p>
+        <p style="font-size: 1rem; color: #777;">انت في المكان الصح   &copy;</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="section-title">محركات الفئة الأساسية</h2>
+        
+        <div class="engines-grid">
+            
+            <div class="engine-card">
+                <div class="engine-num">1</div>
+                <h3>المحرك المبدئي</h3>
+                <div class="engine-price">20 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-code"></i> كود HTML خام</li>
+                    <li><i class="fas fa-file"></i> صفحة واحدة نصية</li>
+                    <li><i class="fas fa-minus-circle"></i> بدون تنسيق CSS</li>
+                    <li><i class="fas fa-bolt"></i> مناسب للطلاب</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_1_بسعر_20ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">2</div>
+                <h3>المحرك البسيط</h3>
+                <div class="engine-price">60 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-paint-brush"></i> تنسيق ألوان بسيط</li>
+                    <li><i class="fas fa-font"></i> خطوط واضحة</li>
+                    <li><i class="fas fa-mobile"></i> يعمل على الكمبيوتر</li>
+                    <li><i class="fas fa-check"></i> تعديل واحد مجاني</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_2_بسعر_60ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">3</div>
+                <h3>المحرك البرونزي</h3>
+                <div class="engine-price">150 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-layer-group"></i> واجهة عصرية</li>
+                    <li><i class="fas fa-images"></i> معرض صور بسيط</li>
+                    <li><i class="fas fa-link"></i> أزرار تواصل</li>
+                    <li><i class="fas fa-tachometer-alt"></i> سرعة تحميل مقبولة</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_3_بسعر_150ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">4</div>
+                <h3>المحرك المطور</h3>
+                <div class="engine-price">316 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-tablet-alt"></i> متجاوب مع الموبايل</li>
+                    <li><i class="fas fa-bars"></i> قائمة تنقل علوية</li>
+                    <li><i class="fas fa-envelope"></i> نموذج اتصال</li>
+                    <li><i class="fas fa-search"></i> تحسين مبدئي للبحث</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_4_بسعر_316ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">5</div>
+                <h3>المحرك الفضي</h3>
+                <div class="engine-price">685 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-cogs"></i> لوحة تحكم بسيطة</li>
+                    <li><i class="fas fa-language"></i> لغة عربية سليمة</li>
+                    <li><i class="fas fa-map-marker-alt"></i> خريطة الموقع</li>
+                    <li><i class="fas fa-share-alt"></i> ربط السوشيال ميديا</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_5_بسعر_685ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">6</div>
+                <h3>المحرك التفاعلي</h3>
+                <div class="engine-price">700 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-video"></i> دعم الفيديو</li>
+                    <li><i class="fas fa-magic"></i> تأثيرات حركية (Animation)</li>
+                    <li><i class="fas fa-user-shield"></i> حماية أساسية</li>
+                    <li><i class="fas fa-headset"></i> دعم فني 3 أيام</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_6_بسعر_700ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+            <div class="engine-card">
+                <div class="engine-num">7</div>
+                <h3>المحرك الذهبي</h3>
+                <div class="engine-price">860 <small>ج.م</small></div>
+                <ul class="engine-specs">
+                    <li><i class="fas fa-store"></i> عرض منتجات (Catalog)</li>
+                    <li><i class="fas fa-rocket"></i> استضافة سريعة</li>
+                    <li><i class="fas fa-certificate"></i> شهادة SSL (القفل)</li>
+                    <li><i class="fas fa-chart-line"></i> إحصائيات الزوار</li>
+                </ul>
+                <a href="https://wa.me/201062796745?text=طلب_المحرك_رقم_7_بسعر_860ج" class="btn-order">اطلب الآن</a>
+            </div>
+
+        </div> <div class="grand-category">
+            <h2 class="grand-title"><i class="fas fa-crown"></i> الفئة الكبرى</h2>
+            
+            <div class="grand-grid">
+                
+                <div class="grand-card">
+                    <div class="engine-num" style="background:var(--gold); color:black;">8</div>
+                    <h3>المحرك الاحترافي</h3>
+                    <div class="engine-price">3,000 <small>ج.م</small></div>
+                    <ul class="engine-specs">
+                        <li><i class="fas fa-database"></i> قواعد بيانات كاملة</li>
+                        <li><i class="fas fa-users-cog"></i> نظام إدارة أعضاء</li>
+                        <li><i class="fas fa-lock"></i> حماية ضد الهكرز</li>
+                        <li><i class="fas fa-laptop-code"></i> برمجة (PHP/Laravel)</li>
+                    </ul>
+                    <a href="https://wa.me/201062796745?text=طلب_المحرك_الكبير_رقم_8_بسعر_3000ج" class="btn-order">بدء المشروع</a>
+                </div>
+
+                <div class="grand-card">
+                    <div class="engine-num" style="background:var(--gold); color:black;">9</div>
+                    <h3>المحرك المتقدم</h3>
+                    <div class="engine-price">9,000 <small>ج.م</small></div>
+                    <ul class="engine-specs">
+                        <li><i class="fas fa-mobile-alt"></i> تطبيق موبايل (Web View)</li>
+                        <li><i class="fas fa-shopping-cart"></i> متجر إلكتروني كامل</li>
+                        <li><i class="fas fa-globe"></i> متعدد اللغات</li>
+                        <li><i class="fas fa-server"></i> سيرفر خاص (VPS Setup)</li>
+                    </ul>
+                    <a href="https://wa.me/201062796745?text=طلب_المحرك_الكبير_رقم_9_بسعر_9000ج" class="btn-order">بدء المشروع</a>
+                </div>
+
+                <div class="grand-card" style="border-color: var(--neon-blue); background: linear-gradient(145deg, #00111a, #000);">
+                    <div class="engine-num" style="background:var(--neon-blue); color:black;">10</div>
+                    <h3 style="color: var(--neon-blue);">المحرك الخارق (Ultimate)</h3>
+                    <div class="engine-price" style="color: var(--neon-blue);">12,050 <small>ج.م</small></div>
+                    <ul class="engine-specs">
+                        <li><i class="fas fa-microchip"></i> برمجة خاصة من الصفر</li>
+                        <li><i class="fas fa-shield-virus"></i> أقوى أنظمة الحماية السيبرانية</li>
+                        <li><i class="fas fa-search-dollar"></i> تصدر نتائج جوجل (Advanced SEO)</li>
+                        <li><i class="fas fa-infinity"></i> دعم فني وتطوير شامل</li>
+                    </ul>
+                    <a href="https://wa.me/201062796745?text=طلب_المحرك_الخارق_رقم_10_بسعر_12050ج" class="btn-order" style="background:var(--neon-blue); color:black;">السيطرة الرقمية</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+<strong>المواقع التي لخدمة الكنيسة اقل من كده التكلفة 
+    <footer>
+        <h3>العجايبي</h3>
+        <p>جميع الحقوق محفوظة للمبرمج <strong>مينا سمير فهمي</strong> © 2026</p>
+
+
+<strong> العميل هو المسؤول الأول والأخير عن نوع المحتوى الذي ينشره على موقعه وعن طريقة استخدامه للبرمجيات.
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #444;"<strong</p>سلام المسيح معكم☺️
+    </footer>
+
+    <a href="https://wa.me/201062796745" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i> تواصل معي
+    </a>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "العجايبي للبرمجة",
+      "image": "",
+      "founder": "مينا سمير فهمي",
+      "telephone": "+201062796745",
+      "url": "",
+      "priceRange": "20 EGP - 12050 EGP",
+      "description": "خدمات برمجية قوية وآمنة من العجايبي مينا سمير فهمي. أسعار محددة وخدمات قانونية ومحمية.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "EG"
+      }
+    }
+    </script>
+
+</body>
+</html>
